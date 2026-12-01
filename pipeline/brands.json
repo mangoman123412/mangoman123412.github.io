@@ -1,0 +1,3602 @@
+{
+ "www.evo.com": {
+  "name": null,
+  "depts": [
+   "skiing-snowboarding-and-winter-sports",
+   "outdoor-camping-and-hiking",
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear",
+   "sports-and-recreation",
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.burton.com": {
+  "name": "Burton",
+  "depts": [
+   "skiing-snowboarding-and-winter-sports",
+   "clothing-fashion-and-accessories",
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "colourpop.com": {
+  "name": "ColourPop",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "supergoop.com": {
+  "name": "Supergoop!",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.chemicalguys.com": {
+  "name": "Chemical Guys",
+  "depts": [
+   "automotive-motorcycle-and-vehicle-parts"
+  ]
+ },
+ "www.cotopaxi.com": {
+  "name": "Cotopaxi",
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "clothing-fashion-and-accessories",
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.awaytravel.com": {
+  "name": "Away",
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.melissaanddoug.com": {
+  "name": "Melissa & Doug",
+  "depts": [
+   "toys-games-and-collectibles"
+  ]
+ },
+ "www.magnatiles.com": {
+  "name": "Magna-Tiles",
+  "depts": [
+   "toys-games-and-collectibles"
+  ]
+ },
+ "www.nomadgoods.com": {
+  "name": "Nomad",
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "www.skullcandy.com": {
+  "name": "Skullcandy",
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "fellowproducts.com": {
+  "name": "Fellow",
+  "depts": [
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "fromourplace.com": {
+  "name": "Our Place",
+  "depts": [
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.hexclad.com": {
+  "name": "HexClad",
+  "depts": [
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.ooni.com": {
+  "name": "Ooni",
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "garden-lawn-and-outdoor-living"
+  ]
+ },
+ "www.allbirds.com": {
+  "name": "Allbirds",
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.wenproducts.com": {
+  "name": "WEN",
+  "depts": [
+   "tools-construction-and-hardware",
+   "garden-lawn-and-outdoor-living",
+   "agriculture-industrial-and-specialty-equipment",
+   "automotive-motorcycle-and-vehicle-parts"
+  ]
+ },
+ "www.donnerdeal.com": {
+  "name": "Donner",
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "www.backtotheroots.com": {
+  "name": "Back to the Roots",
+  "depts": [
+   "garden-lawn-and-outdoor-living"
+  ]
+ },
+ "www.branchfurniture.com": {
+  "name": "Branch",
+  "depts": [
+   "office-school-and-commercial-products",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.baronfig.com": {
+  "name": "Baron Fig",
+  "depts": [
+   "office-school-and-commercial-products"
+  ]
+ },
+ "www.selkirk.com": {
+  "name": "Selkirk",
+  "depts": [
+   "sports-and-recreation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "spikeball.com": {
+  "name": "Spikeball",
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "ruffwear.com": {
+  "name": "Ruffwear",
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.wildone.com": {
+  "name": "Wild One",
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.radpowerbikes.com": {
+  "name": "Rad Power Bikes",
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "hyperice.com": {
+  "name": "Hyperice",
+  "depts": [
+   "health-mobility-and-accessibility",
+   "sports-and-recreation"
+  ]
+ },
+ "www.vivehealth.com": {
+  "name": "Vive Health",
+  "depts": [
+   "health-mobility-and-accessibility"
+  ]
+ },
+ "www.northernbrewer.com": {
+  "name": "Northern Brewer",
+  "depts": [
+   "hobbies"
+  ]
+ },
+ "www.shoepalace.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "kith.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "bdgastore.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "thursdayboots.com": {
+  "name": "Thursday Boot Co.",
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "olukai.com": {
+  "name": "OluKai",
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "kizik.com": {
+  "name": "Kizik",
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "xeroshoes.com": {
+  "name": "Xero Shoes",
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "www.oofos.com": {
+  "name": "OOFOS",
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "blackstoneproducts.com": {
+  "name": "Blackstone",
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "garden-lawn-and-outdoor-living"
+  ]
+ },
+ "www.parachutehome.com": {
+  "name": "Parachute",
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.stanley1913.com": {
+  "name": "Stanley",
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "repfitness.com": {
+  "name": "REP Fitness",
+  "depts": [
+   "sports-and-recreation",
+   "health-mobility-and-accessibility"
+  ]
+ },
+ "ridge.com": {
+  "name": "Ridge",
+  "depts": [
+   "travel-luggage-and-everyday-carry",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "satechi.net": {
+  "name": "Satechi",
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "www.twelvesouth.com": {
+  "name": "Twelve South",
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "www.snowpeak.com": {
+  "name": "Snow Peak",
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "kitchen-appliances-and-dining",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "lifestraw.com": {
+  "name": "LifeStraw",
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "misen.com": {
+  "name": "Misen",
+  "depts": [
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "goodgoodgolf.com": {
+  "name": "Good Good Golf",
+  "depts": [
+   "sports-and-recreation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "westpaw.com": {
+  "name": "West Paw",
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "kyliecosmetics.com": {
+  "name": "Kylie Cosmetics",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.adamspolishes.com": {
+  "name": "Adam's Polishes",
+  "depts": [
+   "automotive-motorcycle-and-vehicle-parts"
+  ]
+ },
+ "www.greenworkstools.com": {
+  "name": "Greenworks",
+  "depts": [
+   "garden-lawn-and-outdoor-living",
+   "tools-construction-and-hardware"
+  ]
+ },
+ "www.calpaktravel.com": {
+  "name": "CALPAK",
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.hanzdefuko.com": {
+  "name": "Hanz de Fuko",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "layrite.com": {
+  "name": "Layrite",
+  "depts": [
+   "beauty-grooming-and-personal-care",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "suavecito.com": {
+  "name": "Suavecito",
+  "depts": [
+   "beauty-grooming-and-personal-care",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "reuzel.com": {
+  "name": "Reuzel",
+  "depts": [
+   "beauty-grooming-and-personal-care",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "byvilain.com": {
+  "name": "Vilain",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.beardbrand.com": {
+  "name": "Beardbrand",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.dukecannon.com": {
+  "name": "Duke Cannon",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.luminskin.com": {
+  "name": "Lumin",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.olaplex.com": {
+  "name": "Olaplex",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.igkhair.com": {
+  "name": "IGK",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "theouai.com": {
+  "name": "OUAI",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "patternbeauty.com": {
+  "name": "Pattern",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.verbproducts.com": {
+  "name": "Verb",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.rarebeauty.com": {
+  "name": "Rare Beauty",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "fentybeauty.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.milkmakeup.com": {
+  "name": "Milk Makeup",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.tower28beauty.com": {
+  "name": "Tower 28",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.summerfridays.com": {
+  "name": "Summer Fridays",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "kosas.com": {
+  "name": "Kosas",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "iliabeauty.com": {
+  "name": "ILIA",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.jonesroadbeauty.com": {
+  "name": "Jones Road",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.glowrecipe.com": {
+  "name": "Glow Recipe",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "touchland.com": {
+  "name": "Touchland",
+  "depts": [
+   "beauty-grooming-and-personal-care",
+   "health-mobility-and-accessibility"
+  ]
+ },
+ "www.tatcha.com": {
+  "name": "Tatcha",
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.shopmoment.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "wandrd.com": {
+  "name": "WANDRD",
+  "depts": [
+   "electronics-and-computing",
+   "travel-luggage-and-everyday-carry",
+   "product-accessories"
+  ]
+ },
+ "neewer.com": {
+  "name": "Neewer",
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories"
+  ]
+ },
+ "www.ulanzi.com": {
+  "name": "Ulanzi",
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories"
+  ]
+ },
+ "betafpv.com": {
+  "name": "BetaFPV",
+  "depts": [
+   "hobbies",
+   "electronics-and-computing"
+  ]
+ },
+ "www.celestron.com": {
+  "name": "Celestron",
+  "depts": [
+   "hobbies",
+   "outdoor-camping-and-hiking",
+   "electronics-and-computing"
+  ]
+ },
+ "ohuhu.com": {
+  "name": "Ohuhu",
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "www.tombowusa.com": {
+  "name": "Tombow",
+  "depts": [
+   "music-art-and-creative-hobbies",
+   "office-school-and-commercial-products"
+  ]
+ },
+ "www.lionbrand.com": {
+  "name": "Lion Brand",
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "www.weareknitters.com": {
+  "name": "We Are Knitters",
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "greatjonesgoods.com": {
+  "name": "Great Jones",
+  "depts": [
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.levoit.com": {
+  "name": "Levoit",
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.brooklinen.com": {
+  "name": "Brooklinen",
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.burrow.com": {
+  "name": "Burrow",
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.floydhome.com": {
+  "name": "Floyd",
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "fablepets.com": {
+  "name": "Fable",
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.ugreen.com": {
+  "name": "UGREEN",
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories"
+  ]
+ },
+ "www.jlab.com": {
+  "name": "JLab",
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories"
+  ]
+ },
+ "us.ecoflow.com": {
+  "name": "EcoFlow",
+  "depts": [
+   "electronics-and-computing",
+   "outdoor-camping-and-hiking",
+   "tools-construction-and-hardware"
+  ]
+ },
+ "www.jackery.com": {
+  "name": "Jackery",
+  "depts": [
+   "electronics-and-computing",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "ugmonk.com": {
+  "name": "Ugmonk",
+  "depts": [
+   "office-school-and-commercial-products",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.aloyoga.com": {
+  "name": "Alo",
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "www.taylorstitch.com": {
+  "name": "Taylor Stitch",
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.outerknown.com": {
+  "name": "Outerknown",
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.trueclassictees.com": {
+  "name": "True Classic",
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.therabody.com": {
+  "name": "Therabody",
+  "depts": [
+   "health-mobility-and-accessibility",
+   "beauty-grooming-and-personal-care",
+   "sports-and-recreation"
+  ]
+ },
+ "monos.com": {
+  "name": "Monos",
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.bioliteenergy.com": {
+  "name": "BioLite",
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "electronics-and-computing"
+  ]
+ },
+ "www.aventon.com": {
+  "name": "Aventon",
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "lectricebikes.com": {
+  "name": "Lectric",
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "super73.com": {
+  "name": "Super73",
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "prioritybicycles.com": {
+  "name": "Priority",
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "cncpts.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "extrabutterny.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "undefeated.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.dtlr.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.socialstatuspgh.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.a-ma-maniere.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.notre-shop.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "sneakerpolitics.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.packershoes.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.onenessboutique.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.lapstoneandhammer.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "wishatl.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.xhibition.co": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "milosport.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "skiing-snowboarding-and-winter-sports",
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear",
+   "outdoor-camping-and-hiking",
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.comorsports.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "skiing-snowboarding-and-winter-sports",
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear",
+   "outdoor-camping-and-hiking",
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.cleanlinesurf.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "skiing-snowboarding-and-winter-sports",
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear",
+   "outdoor-camping-and-hiking",
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.realwatersports.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "skiing-snowboarding-and-winter-sports",
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear",
+   "outdoor-camping-and-hiking",
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.blauerboardshop.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "skiing-snowboarding-and-winter-sports",
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear",
+   "outdoor-camping-and-hiking",
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.chicagomusicexchange.com": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies",
+   "electronics-and-computing"
+  ]
+ },
+ "www.elderly.com": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies",
+   "electronics-and-computing"
+  ]
+ },
+ "www.schoolhouse.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.snowehome.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "hedleyandbennett.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.owalalife.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "brumate.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.igloocoolers.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "credobeauty.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.glossier.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.morphe.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "jeffreestarcosmetics.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.wetnwildbeauty.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "soldejaneiro.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "theinkeylist.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.nativecos.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "necessaire.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "ceremonia.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.gisou.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "mielleorganics.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "uppercutdeluxe.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.baxterofcalifornia.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.getjackblack.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "cremocompany.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "brickellmensproducts.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.everymanjack.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.getbevel.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.scotchporter.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.lockhartsauthentic.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.imperialbarberproducts.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.hensonshaving.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "supply.co": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "us.princesspolly.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.culturekings.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.tenthousand.cc": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.mackweldon.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "unboundmerino.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "fahertybrand.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.marinelayer.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.rails.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.tentree.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.kotn.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "naadam.co": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "outdoorvoices.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "girlfriend.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.setactive.co": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.goodamerican.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "representclo.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "fearofgod.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.stussy.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "us.bape.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.aimeleondore.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "noahny.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "wearebraindead.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.pleasuresnow.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.ironandresin.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.missionworkshop.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "travel-luggage-and-everyday-carry",
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "topodesigns.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "travel-luggage-and-everyday-carry",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.birdies.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "rothys.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "olivercabell.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "www.koio.co": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "www.taftclothing.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "nisolo.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "vessi.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "www.nativeshoes.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear"
+  ]
+ },
+ "www.tegu.com": {
+  "name": null,
+  "depts": [
+   "toys-games-and-collectibles"
+  ]
+ },
+ "us.tonies.com": {
+  "name": null,
+  "depts": [
+   "toys-games-and-collectibles"
+  ]
+ },
+ "us.yotoplay.com": {
+  "name": null,
+  "depts": [
+   "toys-games-and-collectibles"
+  ]
+ },
+ "www.maxbone.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.diggs.pet": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.earthrated.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.tuftandpaw.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.gerbergear.com": {
+  "name": null,
+  "depts": [
+   "tools-construction-and-hardware"
+  ]
+ },
+ "www.fenixlighting.com": {
+  "name": null,
+  "depts": [
+   "tools-construction-and-hardware"
+  ]
+ },
+ "www.trueleafmarket.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.bootstrapfarmer.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living"
+  ]
+ },
+ "www.vegogarden.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living"
+  ]
+ },
+ "www.velotricbike.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "www.heybike.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "www.jasionbike.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "www.wolftoothcomponents.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "silca.cc": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "www.crankbrothers.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "www.ornotbike.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation"
+  ]
+ },
+ "www.repfitness.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "health-mobility-and-accessibility"
+  ]
+ },
+ "www.titan.fitness": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "health-mobility-and-accessibility"
+  ]
+ },
+ "bellsofsteel.us": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.onnit.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "health-mobility-and-accessibility"
+  ]
+ },
+ "www.trxtraining.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.manduka.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.joola.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.engagepickleball.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.badbirdiegolf.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "malbon.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "www.sundaygolf.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "vesselgolf.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.seamusgolf.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.snellgolf.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.googansquad.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.kuiu.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "www.firstlite.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "kammok.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.eaglesnestoutfittersinc.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.nemoequipment.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.bigagnes.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.klymit.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.hyperlitemountaingear.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "zpacks.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.gossamergear.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "durstongear.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.sixmoondesigns.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.goalzero.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "electronics-and-computing"
+  ]
+ },
+ "luminaid.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "grayl.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.peakrefuel.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "nanoleaf.me": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.wyze.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "shokz.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "us.soundcore.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "www.keychron.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "www.gloriousgaming.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "shop.8bitdo.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "www.goretroid.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "www.fifinemicrophone.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing"
+  ]
+ },
+ "www.mous.co": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories"
+  ]
+ },
+ "pelacase.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories"
+  ]
+ },
+ "www.spigen.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories"
+  ]
+ },
+ "www.esrtech.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories"
+  ]
+ },
+ "www.nativeunion.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories"
+  ]
+ },
+ "www.orbitkey.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.dreo.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "cosori.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "etekcity.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "vitruvi.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.coyuchi.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "buffy.co": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "cozyearth.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.sundaycitizen.co": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "weezietowels.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.albanypark.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.sabai.design": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.luluandgeorgia.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.mcgeeandco.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "riflepaperco.com": {
+  "name": null,
+  "depts": [
+   "office-school-and-commercial-products",
+   "home-furniture-and-interior-design",
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "www.areaware.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.yamazakihome.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "baronfig.com": {
+  "name": null,
+  "depts": [
+   "office-school-and-commercial-products"
+  ]
+ },
+ "www.spellbinderspaperarts.com": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "altenew.com": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "www.lawnfawn.com": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "hobbii.com": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "www.enya-music.com": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "www.jhspedals.info": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "www.walrusaudio.com": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "pureenrichment.com": {
+  "name": null,
+  "depts": [
+   "health-mobility-and-accessibility",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.comfier.com": {
+  "name": null,
+  "depts": [
+   "health-mobility-and-accessibility"
+  ]
+ },
+ "renpho.com": {
+  "name": null,
+  "depts": [
+   "health-mobility-and-accessibility",
+   "electronics-and-computing"
+  ]
+ },
+ "beistravel.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.tourparavel.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.nomatic.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.aersf.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.tombihn.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "www.herschel.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "matadorup.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "dbjourney.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry"
+  ]
+ },
+ "goodr.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.knockaround.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "sunski.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.blenderseyewear.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.pitviper.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.vincerocollective.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.brew-watches.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.gorjana.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.puravidabracelets.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.ettika.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "vitalydesign.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.themjewelersny.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.jonessnowboards.com": {
+  "name": null,
+  "depts": [
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.capitasnowboarding.com": {
+  "name": null,
+  "depts": [
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.unionbindingcompany.com": {
+  "name": null,
+  "depts": [
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.factionskis.com": {
+  "name": null,
+  "depts": [
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.momentskis.com": {
+  "name": null,
+  "depts": [
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.jskis.com": {
+  "name": null,
+  "depts": [
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.icelanticskis.com": {
+  "name": null,
+  "depts": [
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.flylowgear.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.686.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.dakine.com": {
+  "name": null,
+  "depts": [
+   "skiing-snowboarding-and-winter-sports",
+   "travel-luggage-and-everyday-carry",
+   "sports-and-recreation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.skida.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "skiing-snowboarding-and-winter-sports"
+  ]
+ },
+ "www.darntough.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.stance.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "vissla.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "www.catchsurf.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.firewiresurfboards.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.surffcs.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "arborcollective.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "loadedboards.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "www.pennyskateboards.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation"
+  ]
+ },
+ "hufworldwide.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "kytebaby.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "toys-games-and-collectibles",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "sollybaby.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "toys-games-and-collectibles",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "meetlalo.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "toys-games-and-collectibles",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "copperpearl.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "toys-games-and-collectibles",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "poshpeanut.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "toys-games-and-collectibles",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.kickeepants.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "toys-games-and-collectibles",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.feature.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.afew-store.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.overkillshop.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.patta.nl": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.urbanindustry.co.uk": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.ohpolly.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.whitefoxboutique.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.beginningboutique.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "edikted.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.tigermist.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.peppermayo.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "meshki.us": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.brixton.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.obeyclothing.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "dimemtl.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.toadandco.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "duckworthco.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.ridgemerino.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.minus33.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "freshcleanthreads.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "lunya.co": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.yourparade.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "tommyjohn.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.saxxunderwear.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "pairofthieves.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "psdunderwear.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "criquetshirts.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.howlerbros.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.freeflyapparel.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "roark.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "katinusa.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.primitiveskate.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.ripndipclothing.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.antisocialsocialclub.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.madhappy.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.johnelliott.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "reigningchamp.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.alexmill.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.frankandoak.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "faithfullthebrand.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.agolde.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.motherdenim.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "dl1961.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.missoma.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.astridandmiyu.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "studs.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.baublebar.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.localeclectic.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.jaxxon.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "nordgreen.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.undone.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "felixgray.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.peepers.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.quayaustralia.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "diffeyewear.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "shadyrays.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.vonzipper.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.spyoptic.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.sundayafternoons.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.primary.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "toys-games-and-collectibles",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.teacollection.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "toys-games-and-collectibles",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "littlesleepies.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "toys-games-and-collectibles",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.farmtofeet.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "feetures.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "www.swiftwick.com": {
+  "name": null,
+  "depts": [
+   "shoes-and-footwear",
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "www.janji.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation",
+   "shoes-and-footwear"
+  ]
+ },
+ "banditrunning.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.districtvision.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.tyr.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.gymreapers.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.sbdapparel.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.greysonclothiers.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.holdernessandbourne.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation",
+   "shoes-and-footwear"
+  ]
+ },
+ "eastsidegolf.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation",
+   "shoes-and-footwear"
+  ]
+ },
+ "www.nathansports.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "ombraz.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "howieshockeytape.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "labgolf.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.evnroll.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.ghostgolf.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.6thsensefishing.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.stcroixrods.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "zmanfishing.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "duckettfishing.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.pelagicgear.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.aftco.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.soillholds.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.badlandspacks.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "www.stoneglacier.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "www.exomtngear.com": {
+  "name": null,
+  "depts": [
+   "outdoor-camping-and-hiking",
+   "clothing-fashion-and-accessories",
+   "sports-and-recreation"
+  ]
+ },
+ "www.lostenterprises.com": {
+  "name": null,
+  "depts": [
+   "sports-and-recreation",
+   "clothing-fashion-and-accessories",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "materialkitchen.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.lodgecastiron.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "smithey.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "fieldcompany.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.finexusa.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.gozney.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.breeo.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "aeropress.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.miir.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.kleankanteen.com": {
+  "name": null,
+  "depts": [
+   "kitchen-appliances-and-dining",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "bruntworkwear.com": {
+  "name": null,
+  "depts": [
+   "clothing-fashion-and-accessories",
+   "tools-construction-and-hardware"
+  ]
+ },
+ "www.maidenhome.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.avocadogreenmattress.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.brooklynbedding.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.zinus.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.hawkinsnewyork.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.heathceramics.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.eastfork.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "yearandday.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "fablehome.co": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.publicgoods.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "hudabeauty.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.patmcgrath.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.rhodeskin.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.hauslabs.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.makeupbymario.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.danessamyricksbeauty.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.juviasplace.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.beautyblender.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.anastasiabeverlyhills.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.westman-atelier.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.meritbeauty.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.saiehello.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.peachandlily.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.kravebeauty.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.cocokind.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.versedskin.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "starface.world": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "herocosmetics.us": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.mariobadescu.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.k18hair.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.t3micro.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "bondiboost.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.phlur.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "snif.co": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "oliveandjune.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.staticnails.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "glamnetic.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.meridiangrooming.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "oarsandalps.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "usehuron.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.ursamajorvt.com": {
+  "name": null,
+  "depts": [
+   "beauty-grooming-and-personal-care"
+  ]
+ },
+ "www.audeze.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.campfireaudio.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.thehouseofmarley.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.soundboks.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.kantoaudio.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.victrola.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.crosleyradio.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.uturnaudio.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "secretlab.co": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "playbackbone.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.switch-bot.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "lockly.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.burga.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "wildflowercases.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.velvetcaviar.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.torras.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.caudabe.com": {
+  "name": null,
+  "depts": [
+   "electronics-and-computing",
+   "product-accessories",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.manhattantoy.com": {
+  "name": null,
+  "depts": [
+   "toys-games-and-collectibles",
+   "cycling-and-personal-transportation",
+   "sports-and-recreation"
+  ]
+ },
+ "www.radioflyer.com": {
+  "name": null,
+  "depts": [
+   "toys-games-and-collectibles",
+   "cycling-and-personal-transportation",
+   "sports-and-recreation"
+  ]
+ },
+ "www.microkickboard.com": {
+  "name": null,
+  "depts": [
+   "toys-games-and-collectibles",
+   "cycling-and-personal-transportation",
+   "sports-and-recreation"
+  ]
+ },
+ "guardianbikes.com": {
+  "name": null,
+  "depts": [
+   "toys-games-and-collectibles",
+   "cycling-and-personal-transportation",
+   "sports-and-recreation"
+  ]
+ },
+ "nuggetcomfort.com": {
+  "name": null,
+  "depts": [
+   "toys-games-and-collectibles",
+   "cycling-and-personal-transportation",
+   "sports-and-recreation"
+  ]
+ },
+ "www.frida.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "toys-games-and-collectibles",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.newtonbaby.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "toys-games-and-collectibles",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.nestedbean.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "toys-games-and-collectibles",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "gathre.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "toys-games-and-collectibles",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "ezpzfun.com": {
+  "name": null,
+  "depts": [
+   "home-furniture-and-interior-design",
+   "toys-games-and-collectibles",
+   "kitchen-appliances-and-dining"
+  ]
+ },
+ "www.zeedog.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "foundmyanimal.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.harrybarker.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.petplay.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.modkat.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.bigbarker.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.benebone.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "www.waggo.com": {
+  "name": null,
+  "depts": [
+   "pets-and-animal-supplies"
+  ]
+ },
+ "vosteed.com": {
+  "name": null,
+  "depts": [
+   "tools-construction-and-hardware",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.rovyvon.com": {
+  "name": null,
+  "depts": [
+   "tools-construction-and-hardware",
+   "outdoor-camping-and-hiking"
+  ]
+ },
+ "www.theragcompany.com": {
+  "name": null,
+  "depts": [
+   "automotive-motorcycle-and-vehicle-parts"
+  ]
+ },
+ "www.ethoscarcare.com": {
+  "name": null,
+  "depts": [
+   "automotive-motorcycle-and-vehicle-parts"
+  ]
+ },
+ "www.abstractocean.com": {
+  "name": null,
+  "depts": [
+   "automotive-motorcycle-and-vehicle-parts"
+  ]
+ },
+ "www.tesery.com": {
+  "name": null,
+  "depts": [
+   "automotive-motorcycle-and-vehicle-parts"
+  ]
+ },
+ "www.clickandgrow.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.lettucegrow.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "mygardyn.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.thesill.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "greenstalkgarden.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "liveouter.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "www.yardbird.com": {
+  "name": null,
+  "depts": [
+   "garden-lawn-and-outdoor-living",
+   "home-furniture-and-interior-design"
+  ]
+ },
+ "himiwaybike.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "engwe-bikes.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.juicedbikes.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "arielrider.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.tenways.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.statebicycle.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.brooklynbicycleco.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.linusbike.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.cafeducycliste.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.chromeindustries.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "restrap.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.hiplok.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.knog.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.ride100percent.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.troyleedesigns.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "dharco.com": {
+  "name": null,
+  "depts": [
+   "cycling-and-personal-transportation",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "zildjian.com": {
+  "name": null,
+  "depts": [
+   "music-art-and-creative-hobbies",
+   "electronics-and-computing"
+  ]
+ },
+ "www.gouletpens.com": {
+  "name": null,
+  "depts": [
+   "office-school-and-commercial-products",
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "thewoobles.com": {
+  "name": null,
+  "depts": [
+   "office-school-and-commercial-products",
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "www.diamondartclub.com": {
+  "name": null,
+  "depts": [
+   "office-school-and-commercial-products",
+   "music-art-and-creative-hobbies"
+  ]
+ },
+ "tortugabackpacks.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "solgaard.co": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry",
+   "clothing-fashion-and-accessories"
+  ]
+ },
+ "www.eaglecreek.com": {
+  "name": null,
+  "depts": [
+   "travel-luggage-and-everyday-carry",
+   "clothing-fashion-and-accessories"
+  ]
+ }
+}
