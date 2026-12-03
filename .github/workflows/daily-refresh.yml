@@ -27,9 +27,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          now=$(gh api repos/${{ github.repository }}/pages --jq .build_type || echo unknown)
+          now=$(gh api repos/${{ github.repository }}/pages --jq .build_type 2>/dev/null || echo unknown)
           echo "Pages build type: $now"
-          if [ "$now" != "workflow" ]; then gh api -X PUT repos/${{ github.repository }}/pages -f build_type=workflow && echo switched; fi
+          if [ "$now" = "legacy" ]; then gh api -X PUT repos/${{ github.repository }}/pages -f build_type=workflow && echo switched || echo "could not switch; set Settings > Pages > Source to GitHub Actions"; fi
+          true
       - name: Restore yesterday's catalog
         uses: actions/cache/restore@v4
         with:
