@@ -1,33 +1,56 @@
 name: daily-refresh
-# Every day: re-pull each store's public product list, re-sort, rebuild and publish the catalog.
+# Every day: re-pull each store's public product list, re-sort, rebuild, and publish the site to GitHub Pages.
+# The catalog is carried between runs in the Actions cache, so the repository only holds code (it stays small,
+# and nothing rewrites history). A push to main republishes the site right away with the last catalog.
 on:
   schedule:
     - cron: '17 9 * * *'   # 3:17 AM Central
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [pipeline/**, .github/workflows/daily-refresh.yml]
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
 concurrency:
-  group: daily-refresh
+  group: pages
   cancel-in-progress: false
 jobs:
-  refresh:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
+      - name: Restore yesterday's catalog
+        uses: actions/cache/restore@v4
+        with:
+          path: data
+          key: snag-data-${{ github.run_id }}
+          restore-keys: snag-data-
       - name: Pull, sort, build
+        if: github.event_name != 'push'
         run: bash pipeline/refresh.sh
-      - name: Publish as one fresh commit (keeps the repository small)
-        run: |
-          rm -rf work
-          git config user.name "snag-bot"
-          git config user.email "snag-bot@users.noreply.github.com"
-          git checkout --orphan fresh
-          git add -A
-          git commit -q -m "Daily catalog refresh $(date -u +%F)"
-          git push -f origin fresh:main
+      - name: Point the app at this catalog
+        run: python3 pipeline/stamp.py
+      - name: Keep this catalog for tomorrow
+        if: github.event_name != 'push'
+        uses: actions/cache/save@v4
+        with:
+          path: data
+          key: snag-data-${{ github.run_id }}
+      - name: Assemble the site
+        run: rsync -a --exclude .git --exclude .github --exclude pipeline --exclude work ./ _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
